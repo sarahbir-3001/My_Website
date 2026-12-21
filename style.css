@@ -1,0 +1,292 @@
+body {
+  font-family: Arial;
+  background-color: rgb(250, 246, 240);
+  color: black;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  color: rgb(43, 29, 25);
+}
+
+a {
+  color: rgb(123, 36, 54);
+  text-decoration: none;
+  transition-property: color;
+  transition-duration: 0.3s;
+}
+
+a:hover {
+  color: rgb(92, 25, 39);
+  text-decoration: underline;
+}
+
+header {
+  background-color: white;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(210, 200, 185);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: rgb(123, 36, 54);
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  row-gap: 15px;
+  column-gap: 15px;
+}
+
+nav a {
+  color: black;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition-property: background-color, color;
+  transition-duration: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: rgb(123, 36, 54);
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  animation-name: fadeIn;
+  animation-duration: 0.8s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.intro {
+  background-color: rgb(243, 236, 225);
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(210, 200, 185);
+}
+
+.intro h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  font-size: 16px;
+  color: rgb(80, 80, 80);
+  margin-bottom: 18px;
+}
+
+.button {
+  display: inline-block;
+  background-color: rgb(123, 36, 54);
+  color: white;
+  padding: 10px 18px;
+  border-style: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  transition-property: background-color, transform;
+  transition-duration: 0.3s;
+}
+
+.button:hover {
+  background-color: rgb(92, 25, 39);
+  color: white;
+  transform: scale(1.04);
+  text-decoration: none;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+#books {
+  max-width: 1050px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+#books h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.books {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 20px;
+  column-gap: 20px;
+}
+
+.book {
+  width: 280px;
+  background-color: white;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(210, 200, 185);
+  border-radius: 12px;
+  padding: 15px;
+  transition-property: transform, border-color;
+  transition-duration: 0.3s;
+}
+
+.book:hover {
+  transform: translateY(-6px);
+  border-color: rgb(123, 36, 54);
+}
+
+.book img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition-property: transform;
+  transition-duration: 0.3s;
+}
+
+.book:hover img {
+  transform: scale(1.03);
+}
+
+.book h3 {
+  margin: 10px 0 6px;
+  font-size: 19px;
+}
+
+.book p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: rgb(70, 70, 70);
+}
+
+.book .button {
+  margin-top: 10px;
+}
+
+.box {
+  max-width: 750px;
+  margin: 30px auto;
+  background-color: white;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(210, 200, 185);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.box h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(180, 170, 155);
+  background-color: white;
+}
+
+tr {
+  transition-property: background-color;
+  transition-duration: 0.3s;
+}
+
+tr:hover {
+  background-color: rgb(250, 246, 240);
+}
+
+th, td {
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(180, 170, 155);
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: rgb(243, 236, 225);
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input, select, textarea {
+  width: 95%;
+  padding: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(180, 170, 155);
+  border-radius: 6px;
+  font-size: 14px;
+  transition-property: border-color;
+  transition-duration: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: rgb(123, 36, 54);
+}
+
+textarea {
+  height: 100px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    row-gap: 10px;
+    column-gap: 10px;
+  }
+
+  .book {
+    width: 90%;
+  }
+}
