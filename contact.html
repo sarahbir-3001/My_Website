@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact - The Gilded Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">The Gilded Page</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1>Contact and Suggest a Book</h1>
+      <p>Have a favorite book or series you would like reviewed next? Fill out the form below to send a recommendation.</p>
+    </div>
+
+    <div class="box">
+      <h2>Book Recommendation Form</h2>
+      <form action="#" method="get">
+        <div class="field">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="field">
+          <label for="book">Book or Series Name</label>
+          <input type="text" id="book" name="book" placeholder="e.g., Percy Jackson" required>
+        </div>
+
+        <div class="field">
+          <label for="format">Format</label>
+          <select id="format" name="format">
+            <option value="series">Series</option>
+            <option value="standalone">Stand-Alone</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Why do you recommend it?</label>
+          <textarea id="message" name="message" placeholder="Write a short note..." required></textarea>
+        </div>
+
+        <button type="submit" class="button">Submit</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>The Gilded Page - Fictional Book Reviews and Reading Guides</p>
+    <p>Created by Sarah Bir, BE CSE(AI-ML), 2610993001</p>
+  </footer>
+</body>
+</html>
